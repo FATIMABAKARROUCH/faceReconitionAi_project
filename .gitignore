@@ -1,0 +1,20 @@
+﻿# Python
+__pycache__/
+*.pyc
+venv/
+env/
+
+# Secrets
+.env
+
+# Editeur / systeme
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Gros fichiers / donnees privees
+*.mp4
+*.avi
+dataset/
+faces/
